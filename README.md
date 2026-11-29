@@ -91,14 +91,14 @@ Sunday                   3568 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-TypeScript               1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
-Other                    1 hr 11 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
-Docker                   54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Bash                     51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-JSON                     49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
+Docker                   54 mins             █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
+Bash                     50 mins             █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
+Caddyfile                43 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
+JSON                     41 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
+YAML                     33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
 
 💻 Operating System: 
-Linux                    6 hrs 44 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -118,5 +118,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 06:28:59 UTC
+ Last Updated on 29/11/2026 05:47:39 UTC
 <!--END_SECTION:waka-->
