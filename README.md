@@ -56,7 +56,7 @@ ___
 
 > 📦 1.8 MB Used in GitHub's Storage 
  > 
-> 🏆 1,408 Contributions in the Year 2026
+> 🏆 1,410 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -70,7 +70,7 @@ ___
 🌞 Morning                3299 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
 🌆 Daytime                5540 commits        ████████░░░░░░░░░░░░░░░░░   30.07 % 
 🌃 Evening                5640 commits        ████████░░░░░░░░░░░░░░░░░   30.62 % 
-🌙 Night                  3942 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
+🌙 Night                  3943 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
@@ -79,9 +79,9 @@ Monday                   3231 commits        ████░░░░░░░�
 Tuesday                  2247 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
 Wednesday                1927 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
 Thursday                 2496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Friday                   2252 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Friday                   2252 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
 Saturday                 2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
-Sunday                   3568 commits        █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
+Sunday                   3569 commits        █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
 ```
 
 
@@ -91,14 +91,14 @@ Sunday                   3568 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Docker                   54 mins             █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
-Bash                     50 mins             █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
-Caddyfile                43 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
-JSON                     41 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
-YAML                     33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
+YAML                     1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+Docker                   1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
+TypeScript               1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Bash                     51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+JSON                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.44 % 
 
 💻 Operating System: 
-Linux                    4 hrs 10 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -118,5 +118,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 05:47:39 UTC
+ Last Updated on 30/11/2026 06:22:56 UTC
 <!--END_SECTION:waka-->
