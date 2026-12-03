@@ -50,7 +50,7 @@
 
 ___
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.47%20million%20lines%20of%20code-blue?style=for-the-badge)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.44%20million%20lines%20of%20code-blue?style=for-the-badge)
 
 **🐱 My GitHub Data** 
 
@@ -67,21 +67,21 @@ ___
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3299 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
-🌆 Daytime                5540 commits        ████████░░░░░░░░░░░░░░░░░   30.06 % 
-🌃 Evening                5640 commits        ████████░░░░░░░░░░░░░░░░░   30.61 % 
-🌙 Night                  3948 commits        █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+🌞 Morning                3287 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
+🌆 Daytime                5509 commits        ████████░░░░░░░░░░░░░░░░░   30.04 % 
+🌃 Evening                5613 commits        ████████░░░░░░░░░░░░░░░░░   30.60 % 
+🌙 Night                  3932 commits        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   3231 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
-Tuesday                  2247 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-Wednesday                1927 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
-Thursday                 2496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Friday                   2252 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
-Saturday                 2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
-Sunday                   3574 commits        █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
+Monday                   3231 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
+Tuesday                  2245 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Wednesday                1926 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
+Thursday                 2488 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
+Friday                   2221 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
+Saturday                 2669 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+Sunday                   3561 commits        █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
 ```
 
 
@@ -91,14 +91,15 @@ Sunday                   3574 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     1 hr 23 mins        █████████░░░░░░░░░░░░░░░░   36.61 % 
-TypeScript               1 hr 1 min          ███████░░░░░░░░░░░░░░░░░░   26.68 % 
-Docker                   52 mins             ██████░░░░░░░░░░░░░░░░░░░   22.97 % 
-Git Config               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-JavaScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+YAML                     1 hr 34 mins        █████████░░░░░░░░░░░░░░░░   34.28 % 
+TypeScript               1 hr 11 mins        ███████░░░░░░░░░░░░░░░░░░   26.19 % 
+Docker                   52 mins             █████░░░░░░░░░░░░░░░░░░░░   19.11 % 
+Git Config               16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+JavaScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 💻 Operating System: 
-Linux                    3 hrs 48 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 30 mins       █████████████████████████   98.36 % 
+Windows                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -118,5 +119,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 20:17:10 UTC
+ Last Updated on 03/12/2026 23:56:37 UTC
 <!--END_SECTION:waka-->
