@@ -91,15 +91,15 @@ Sunday                   3575 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-TypeScript               19 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
-Python                   13 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-Other                    12 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-YAML                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+Python                   23 mins             ██████░░░░░░░░░░░░░░░░░░░   25.82 % 
+Bash                     22 mins             ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
+TypeScript               19 mins             █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
+YAML                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+Git Config               6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
 
 💻 Operating System: 
-Linux                    1 hr                ████████████████████░░░░░   78.15 % 
-Windows                  16 mins             █████░░░░░░░░░░░░░░░░░░░░   21.85 % 
+Linux                    1 hr 24 mins        ████████████████████████░   94.94 % 
+Windows                  4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -119,5 +119,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 10:00:53 UTC
+ Last Updated on 09/12/2026 09:51:00 UTC
 <!--END_SECTION:waka-->
