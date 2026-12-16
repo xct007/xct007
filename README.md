@@ -70,7 +70,7 @@ ___
 🌞 Morning                3299 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
 🌆 Daytime                5540 commits        ████████░░░░░░░░░░░░░░░░░   30.07 % 
 🌃 Evening                5640 commits        ████████░░░░░░░░░░░░░░░░░   30.62 % 
-🌙 Night                  3942 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
+🌙 Night                  3943 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
@@ -79,9 +79,9 @@ Monday                   3231 commits        ████░░░░░░░�
 Tuesday                  2247 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
 Wednesday                1927 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
 Thursday                 2496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Friday                   2252 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Friday                   2252 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
 Saturday                 2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
-Sunday                   3568 commits        █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
+Sunday                   3569 commits        █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
 ```
 
 
@@ -91,14 +91,14 @@ Sunday                   3568 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Markdown                 1 hr 48 mins        ████████████░░░░░░░░░░░░░   46.67 % 
-Bash                     1 hr 9 mins         ███████░░░░░░░░░░░░░░░░░░   29.77 % 
-Python                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-Text                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Markdown                 1 hr 50 mins        ███████████░░░░░░░░░░░░░░   42.80 % 
+Python                   1 hr 4 mins         ██████░░░░░░░░░░░░░░░░░░░   25.02 % 
+Bash                     54 mins             █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
+Text                     16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 
 💻 Operating System: 
-Linux                    3 hrs 52 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -118,5 +118,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 18:30:48 UTC
+ Last Updated on 16/12/2026 11:08:22 UTC
 <!--END_SECTION:waka-->
