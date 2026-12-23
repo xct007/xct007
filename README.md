@@ -91,14 +91,12 @@ Sunday                   3568 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Python                   55 mins             █████████████████████░░░░   84.59 % 
-JSON                     5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
-Markdown                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-INI                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Python                   8 mins              ██████████████░░░░░░░░░░░   54.40 % 
+JSON                     5 mins              █████████░░░░░░░░░░░░░░░░   37.00 % 
+Markdown                 1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
 
 💻 Operating System: 
-Linux                    1 hr 5 mins         █████████████████████████   100.00 % 
+Linux                    15 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -118,5 +116,5 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xct007/xct007/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 05:43:25 UTC
+ Last Updated on 23/12/2026 04:56:38 UTC
 <!--END_SECTION:waka-->
